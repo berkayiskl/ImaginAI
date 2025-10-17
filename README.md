@@ -1,6 +1,6 @@
 # 🎨 ImaginAI – FusionBrain Görüntü Üretici Discord Botu
 
-**Rendera**, kullanıcıların yazdıkları *prompt*’lardan yüksek kaliteli görseller üreten akıllı bir Discord botudur.  
+**ImaginAI**, kullanıcıların yazdıkları *prompt*’lardan yüksek kaliteli görseller üreten akıllı bir Discord botudur.  
 Bot, [FusionBrain API](https://fusionbrain.ai/) altyapısını kullanarak yapay zekâ destekli görüntü üretimi sağlar.
 
 ---
